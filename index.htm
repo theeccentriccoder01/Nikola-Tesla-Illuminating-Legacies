@@ -4,6 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Nikola Tesla - Tribute by Sagnik</title>
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
     <link rel="stylesheet" href="./styles.css">
     <link rel="icon" type="image/png" href="favicon/favicon-96x96.png" sizes="96x96" />
     <link rel="icon" type="image/svg+xml" href="favicon/favicon.svg" />
@@ -18,7 +19,7 @@
     
     <button class="theme-toggle" onclick="toggleTheme()">🌙 Dark Theme</button>
     <!-- Sidebar Navigation -->
-    <div class="left-sidebar">
+    <!-- <div class="left-sidebar">
     <ul>
         <li><a href="#timeline">Timeline</a></li>
         <li><a href="#qualities">Qualities</a></li>
@@ -26,10 +27,32 @@
         <li><a href="#ending">Final Years</a></li>
         <li><a href="#legacy">Legacy</a></li>
     </ul>
-    </div>
+    </div> -->
+    <nav class="bottom-navbar">
+        <ul>
+            <li><a href="#home" class="active">
+                <i class="ph-fill ph-house"></i>
+            </a></li>
+            <li><a href="#timeline">
+                <i class="ph-fill ph-timer"></i>
+            </a></li>
+            <li><a href="#qualities">
+                <i class="ph-fill ph-sparkle"></i>
+            </a></li>
+            <li><a href="#challenges">
+                <i class="ph-fill ph-target"></i>
+            </a></li>
+            <li><a href="#ending">
+                <i class="ph-fill ph-scroll"></i>
+            </a></li>
+            <li><a href="#legacy">
+                <i class="ph-fill ph-trophy"></i>
+            </a></li>
+        </ul>
+    </nav>
 
     <div class="main-content">
-    <header>
+    <header id="home">
         <div class="header-content">
             <div class="header-text">
                 <h1>Nikola Tesla</h1>

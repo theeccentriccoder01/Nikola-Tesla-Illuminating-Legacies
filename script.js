@@ -176,3 +176,27 @@ document.addEventListener('click', function(e) {
         setTimeout(() => spark.remove(), 1000);
     }
 });
+
+document.addEventListener('DOMContentLoaded', () => {
+    const sections = document.querySelectorAll('section, header');
+    const navLinks = document.querySelectorAll('.bottom-navbar a');
+
+    const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                navLinks.forEach(link => {
+                    link.classList.remove('active');
+                    if (link.getAttribute('href').substring(1) === entry.target.id) {
+                        link.classList.add('active');
+                    }
+                });
+            }
+        });
+    }, {
+        threshold: 0.7 // Section is considered active when 70% visible
+    });
+
+    sections.forEach(section => {
+        observer.observe(section);
+    });
+});
