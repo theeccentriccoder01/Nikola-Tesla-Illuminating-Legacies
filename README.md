@@ -8,25 +8,25 @@ This interactive tribute webpage celebrates the life, achievements, and enduring
 
 ## ✨ Experience the Tribute
 
-[![Open in GitHub Pages](https://img.shields.io/badge/View-Live%20Demo-brightgreen?style=for-the-badge)](https://eccentriccoder01.github.io/Nikola-Tesla-Illuminating-Legacies)
+[![Open in GitHub Pages](https://img.shields.io/badge/View-Live%20Demo-brightgreen?style=for-the-badge)](https://theeccentriccoder.github.io/Nikola-Tesla-Illuminating-Legacies)
 
  <div align="center">
  <p>
 
 [![Open Source Love svg1](https://badges.frapsoft.com/os/v1/open-source.svg?v=103)](https://github.com/ellerbrock/open-source-badges/)
 ![PRs Welcome](https://img.shields.io/badge/PRs-Welcome-brightgreen.svg?style=flat)
-![Visitors](https://api.visitorbadge.io/api/Visitors?path=eccentriccoder01%2FNikola-Tesla-Illuminating-Legacies%20&countColor=%23263759&style=flat)
-![GitHub Forks](https://img.shields.io/github/forks/eccentriccoder01/Nikola-Tesla-Illuminating-Legacies)
-![GitHub Repo Stars](https://img.shields.io/github/stars/eccentriccoder01/Nikola-Tesla-Illuminating-Legacies)
-![GitHub Contributors](https://img.shields.io/github/contributors/eccentriccoder01/Nikola-Tesla-Illuminating-Legacies)
-![GitHub Last Commit](https://img.shields.io/github/last-commit/eccentriccoder01/Nikola-Tesla-Illuminating-Legacies)
-![GitHub Repo Size](https://img.shields.io/github/repo-size/eccentriccoder01/Nikola-Tesla-Illuminating-Legacies)
-![GitHub Total Lines](https://sloc.xyz/github/eccentriccoder01/Nikola-Tesla-Illuminating-Legacies)
-![Github](https://img.shields.io/github/license/eccentriccoder01/Nikola-Tesla-Illuminating-Legacies)
-![GitHub Issues](https://img.shields.io/github/issues/eccentriccoder01/Nikola-Tesla-Illuminating-Legacies)
-![GitHub Closed Issues](https://img.shields.io/github/issues-closed-raw/eccentriccoder01/Nikola-Tesla-Illuminating-Legacies)
-![GitHub Pull Requests](https://img.shields.io/github/issues-pr/eccentriccoder01/Nikola-Tesla-Illuminating-Legacies)
-![GitHub Closed Pull Requests](https://img.shields.io/github/issues-pr-closed/eccentriccoder01/Nikola-Tesla-Illuminating-Legacies)
+![Visitors](https://api.visitorbadge.io/api/Visitors?path=theeccentriccoder%2FNikola-Tesla-Illuminating-Legacies%20&countColor=%23263759&style=flat)
+![GitHub Forks](https://img.shields.io/github/forks/theeccentriccoder/Nikola-Tesla-Illuminating-Legacies)
+![GitHub Repo Stars](https://img.shields.io/github/stars/theeccentriccoder/Nikola-Tesla-Illuminating-Legacies)
+![GitHub Contributors](https://img.shields.io/github/contributors/theeccentriccoder/Nikola-Tesla-Illuminating-Legacies)
+![GitHub Last Commit](https://img.shields.io/github/last-commit/theeccentriccoder/Nikola-Tesla-Illuminating-Legacies)
+![GitHub Repo Size](https://img.shields.io/github/repo-size/theeccentriccoder/Nikola-Tesla-Illuminating-Legacies)
+![GitHub Total Lines](https://sloc.xyz/github/theeccentriccoder/Nikola-Tesla-Illuminating-Legacies)
+![Github](https://img.shields.io/github/license/theeccentriccoder/Nikola-Tesla-Illuminating-Legacies)
+![GitHub Issues](https://img.shields.io/github/issues/theeccentriccoder/Nikola-Tesla-Illuminating-Legacies)
+![GitHub Closed Issues](https://img.shields.io/github/issues-closed-raw/theeccentriccoder/Nikola-Tesla-Illuminating-Legacies)
+![GitHub Pull Requests](https://img.shields.io/github/issues-pr/theeccentriccoder/Nikola-Tesla-Illuminating-Legacies)
+![GitHub Closed Pull Requests](https://img.shields.io/github/issues-pr-closed/theeccentriccoder/Nikola-Tesla-Illuminating-Legacies)
  </p>
  </div>
 
@@ -72,7 +72,7 @@ To know more never-heard-before facts about the visionary scientist, check out t
 1.  **Clone the repository:**
 
     ```bash
-    git clone https://github.com/eccentriccoder01/Nikola-Tesla-Illuminating-Legacies.git
+    git clone https://github.com/theeccentriccoder/Nikola-Tesla-Illuminating-Legacies.git
     ```
 
 2.  **Navigate to the project directory:**
@@ -122,7 +122,7 @@ This project is open-source and available under the MIT License.
 
 ## 📞 Contact
 
-Developed by [Eccentric Explorer](https://eccentriccoder01.github.io/Me)
+Developed by [Eccentric Explorer](https://theeccentriccoder.github.io/Me)
 
 Feel free to reach out with any questions or feedback\!
 
