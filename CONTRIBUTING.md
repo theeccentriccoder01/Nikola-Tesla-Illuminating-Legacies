@@ -46,7 +46,7 @@
 
 **9.** Setup a reference(remote) to the original repository to get all the changes from the remote.
 ```
-   git remote add upstream https://github.com/theeccentriccoder/Nikola-Tesla-Illuminating-Legacies.git
+   git remote add upstream https://github.com/theeccentriccoder01/Nikola-Tesla-Illuminating-Legacies.git
 ```
 
 **10.** Check the remotes for this repository.
